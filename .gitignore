@@ -1,0 +1,5 @@
+# Live-trading state and secrets never enter the repository.
+bot-state.json
+agent-secret.json
+*.secret.json
+__pycache__/
